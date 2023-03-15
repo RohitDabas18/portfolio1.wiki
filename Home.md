@@ -13,4 +13,24 @@ Pytest is one of the most popular and easy to use test framework in Python. It p
 ```
 pip install pytest
 ```
- 
+## Conventions to create tests
+- All files with tests should start or end with "test"
+- While defining tests within class, classname should start with "Test"
+- All test methods should start with "test_"
+example: 
+```
+""" File name: test_example.py """
+import pytest
+def sum(n1, n2):
+    return n1 + n2
+def test_sum():
+    assert sum(1,2) == 3
+```
+
+## Running Tests
+```
+pytest test_example.py
+``` 
+
+
+## 
