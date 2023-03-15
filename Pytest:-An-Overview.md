@@ -20,10 +20,12 @@ pip install pytest
 
 Example: 
 ```
-""" File name: test_example.py """
-import pytest
+""" Code file """
 def sum(n1, n2):
     return n1 + n2
+
+""" Test File name: test_example.py """
+import pytest
 def test_sum():
     assert sum(1,2) == 3
 ```
@@ -31,6 +33,8 @@ def test_sum():
 ## Running Tests
 ```
 pytest test_example.py
-``` 
+```
+## Output
+<img width="1070" alt="run" src="https://user-images.githubusercontent.com/90582474/225441967-5c997554-b79f-49e8-85be-aca84ae51934.png">
 
 ## 
