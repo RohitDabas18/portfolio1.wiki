@@ -17,7 +17,8 @@ pip install pytest
 - All files with tests should start or end with "test"
 - While defining tests within class, classname should start with "Test"
 - All test methods should start with "test_"
-example: 
+
+Example: 
 ```
 """ File name: test_example.py """
 import pytest
@@ -31,6 +32,5 @@ def test_sum():
 ```
 pytest test_example.py
 ``` 
-
 
 ## 
