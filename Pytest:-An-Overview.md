@@ -83,5 +83,7 @@ Pytest uses one of the following files to read the configuration depending on to
 - tox.ini: while using tox to test code in multiple environment
 - setup.cfg: used when project has been packaged
 
-Pytest provides a variety of configuration parameters. These could be further explored [here](https://subscription.packtpub.com/book/web-development/9781789347562/2/ch02lvl1sec11/configuration-pytest-ini)
+Pytest provides a variety of configuration parameters. These could be further explored [here.](https://subscription.packtpub.com/book/web-development/9781789347562/2/ch02lvl1sec11/configuration-pytest-ini)
 
+## Plugins
+Pytest is highly extensible by providing huge number of plugins. There are around 1007 plugins available which can 
