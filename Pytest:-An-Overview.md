@@ -35,11 +35,11 @@ def test_sum():
 pytest test_example.py
 ```
 ## Output
-Passing tests:
+### Passing tests:
 
 <img width="1070" alt="run" src="https://user-images.githubusercontent.com/90582474/225441967-5c997554-b79f-49e8-85be-aca84ae51934.png">
 
-Failing Tests:
+### Failing Tests:
 
 <img width="1089" alt="Screenshot 2023-03-15 at 7 42 35 PM" src="https://user-images.githubusercontent.com/90582474/225488014-4234050a-1309-4b13-80d3-1d4d5bae7f74.png">
 
@@ -48,6 +48,14 @@ Failing Tests:
 ### Pytest Fixtures:
 Pytest provides the powerful feature of creating fixtures which are the functions that get executed before every test function they are applied to. Fixtures help in setting up environment for each test. They could be used to feed input data like database connections, test urls etc to multiple test functions that require them.
 A fixture can be defined by using ```@pytest.fixture``` notation above the functions's definition.
+Example:
+```
+@pytest.fixture
+def db_conn():
+    // code to connect to db
+```
+To attach this fixture to a test function, ```db_conn``` can be passed as argument. Pytest makes sure to execute fixture prior to executing the test.
+
 
 ### Parametrizing test functions
 
