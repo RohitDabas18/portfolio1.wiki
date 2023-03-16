@@ -46,7 +46,7 @@ pytest test_example.py
 
 ## Advanced Features
 ### Pytest Fixtures:
-Pytest provides the powerful feature of creating fixtures which are the functions that get executed before every test function they are applied to. Fixtures help in setting up environment for each test. They could be used to feed input data like database connections, test urls etc to multiple test functions that require them.
+Pytest provides the powerful feature of creating fixtures which are the functions that get executed before every test function they are applied to. Fixtures help in setting up environment for each test, providing a baseline upon which the test can be executed repeatedly and reliably. They could be used to feed input data like database connections, test urls etc to multiple test functions that require them. The most important use of fixtures includes execution of setup and teardown phases for the tests.
 A fixture can be defined by using ```@pytest.fixture``` notation above the functions's definition.
 Example:
 ```
@@ -58,9 +58,18 @@ To attach this fixture to a test function, ```db_conn``` can be passed as argume
 
 To make a fixture available to all test cases, we can make use of "Auto use" fixture by declaring ```@pytest.fixture(autouse=True)```
 
-Fixtures promote reusability, modularity and even defining hierarchy between the fixtures. 
+Fixtures promote reusability, modularity and even defining hierarchy between the fixtures to efficiently deal with dependencies without coding explicitly to handle them. 
 
-To use 
+Further scopes for each fixture can be defined to specify when should teardown for that fixture take place.
 
-### Parametrizing test functions
+### Parametrized test functions
+Apart from using fixtures to pass input data, the test functions can be parametrized using ```@pytest.mark.parametrize ``` decorator and passing argument names and values.
+Example:
+```
+@pytest.mark.parametrize("a, b, expected", (2, 3, 5))
+def test_sum(a, b, expected):
+    assert sum(a, b) == expected
+```
+
+## Configuration:
 
