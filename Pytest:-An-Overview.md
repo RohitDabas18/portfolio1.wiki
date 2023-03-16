@@ -95,4 +95,12 @@ Some of the popular plugins are:
 - [pytest-html](https://pypi.org/project/pytest-html/): for displaying results using webpage.
 - [pytest-parallel](https://pypi.org/project/pytest-parallel/): for running tests in parallel.
 
+## References:
+[1] https://docs.pytest.org/en/7.2.x/#
+
+[2] https://docs.pytest.org/en/7.2.x/reference/fixtures.html#fixture 
+
+[3] https://www.guru99.com/pytest-tutorial.html
+
+[3]
 
