@@ -1,5 +1,8 @@
 # Pytest Framework
 
+## Team name: Team 12
+
+## Introduction
 Pytest is one of the most popular and easy to use test framework in Python. It provides a convenient way to automate the process of test execution by writing simple and scalable test cases for databases, APIs and User Interfaces.
 
 ## Advantages:
@@ -102,5 +105,5 @@ Some of the popular plugins are:
 
 [3] https://www.guru99.com/pytest-tutorial.html
 
-[3]
+[4] https://docs.pytest.org/en/7.1.x/how-to/plugins.html
 
