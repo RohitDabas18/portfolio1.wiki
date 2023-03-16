@@ -86,4 +86,13 @@ Pytest uses one of the following files to read the configuration depending on to
 Pytest provides a variety of configuration parameters. These could be further explored [here.](https://subscription.packtpub.com/book/web-development/9781789347562/2/ch02lvl1sec11/configuration-pytest-ini)
 
 ## Plugins
-Pytest is highly extensible by providing huge number of plugins. There are around 1007 plugins available which can 
+Pytest is highly extensible by providing huge number of plugins. There are around 1007 plugins available which can significantly improve overall experience of testing with Pytest. 
+
+Pytest provides an easy way to integrate different plugins as once a plugin is installed, Pytest automatically finds and integrates it, without the need to explicitly activate the plugin.
+Some of the popular plugins are:
+
+- [pytest-sugar](https://pypi.org/project/pytest-sugar/): for getting more intuitive test results.
+- [pytest-html](https://pypi.org/project/pytest-html/): for displaying results using webpage.
+- [pytest-parallel](https://pypi.org/project/pytest-parallel/): for running tests in parallel.
+
+
