@@ -71,5 +71,17 @@ def test_sum(a, b, expected):
     assert sum(a, b) == expected
 ```
 
+### Marking test cases:
+Pytest provides functionality for both builtin as well as custom markers.
+
+Some builtin markers in Pytest include ```skip, skipif, xfail, parametrize ``` 
+Also, we can attached custom markers to the test functions especially while creating subsets out of a large collection of test cases i.e. to selectively execute only marked test cases.
+
 ## Configuration:
+Pytest uses one of the following files to read the configuration depending on tools being used:
+- pytest.ini: used in absence of any other tooling
+- tox.ini: while using tox to test code in multiple environment
+- setup.cfg: used when project has been packaged
+
+Pytest provides a variety of configuration parameters. These could be further explored [here](https://subscription.packtpub.com/book/web-development/9781789347562/2/ch02lvl1sec11/configuration-pytest-ini)
 
