@@ -56,6 +56,11 @@ def db_conn():
 ```
 To attach this fixture to a test function, ```db_conn``` can be passed as argument. Pytest makes sure to execute fixture prior to executing the test.
 
+To make a fixture available to all test cases, we can make use of "Auto use" fixture by declaring ```@pytest.fixture(autouse=True)```
+
+Fixtures promote reusability, modularity and even defining hierarchy between the fixtures. 
+
+To use 
 
 ### Parametrizing test functions
 
